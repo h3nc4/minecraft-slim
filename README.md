@@ -23,7 +23,7 @@ docker run -d \
   -p 25565:25565 \
   -v "${PWD}/data:/data" \
   --name minecraft \
-  h3nc4/minecraft-slim
+  docker.io/h3nc4/minecraft-slim
 ```
 
 The server console is on the container's stdin. Start it with `-it` in place of `-d` to type commands, or attach later with `docker attach minecraft`. The entrypoint passes `nogui`, so no window is involved either way.
@@ -38,7 +38,7 @@ docker run -d \
   -v "${PWD}/data:/data" \
   -e JDK_JAVA_OPTIONS="-Xmx4G -Xms4G" \
   --name minecraft \
-  h3nc4/minecraft-slim
+  docker.io/h3nc4/minecraft-slim
 ```
 
 Every variable that arrives prints a `Picked up` line at startup, which confirms it was read.
