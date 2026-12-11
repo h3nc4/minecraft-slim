@@ -16,7 +16,7 @@
 
 ################################################################################
 # JRE Builder
-FROM docker.io/library/eclipse-temurin:25.0.5.1_2-jre@sha256:daac5882d913911e9e6a8636545b89fa774963a97a2f18f57825d288246ff15a AS jre-builder
+FROM docker.io/library/eclipse-temurin:27.0.1.0-jre@sha256:acfb350b50e707addf3dcbb47f7052d1882d1e5f1670ce838a9c7838d82d4fe5 AS jre-builder
 
 # Create rootfs
 RUN mkdir -p /rootfs/opt/java /rootfs/tmp && \
